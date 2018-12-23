@@ -1,0 +1,1 @@
+This is a fractal wiki, and has [self-similarity](https://github.com/Fl4v1u5/Fractal/wiki)!
